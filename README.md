@@ -72,3 +72,4 @@ Berikut adalah urutan langkah yang direkomendasikan untuk membangun infrastruktu
 | [5-reactjs-deployment.md](./5-reactjs-deployment.md) | Build ReactJS & Deploy via Nginx di Server 2 |
 | [6-springboot-autoscaling.md](./6-springboot-autoscaling.md) | Spring Boot YAML, HPA, KEDA & Node Affinity |
 | [7-devsecops-monitoring.md](./7-devsecops-monitoring.md) | SAST, WAF, Network Policies & Centralized Logging |
+| [8-saas-multi-tenant-domain.md](./8-saas-multi-tenant-domain.md) | SaaS Multi-Tenant: domain2.id + IP Publik kedua (FortiGate, APISix, Keycloak, Spring Boot) |
